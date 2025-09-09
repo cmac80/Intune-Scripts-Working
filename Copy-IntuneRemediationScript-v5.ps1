@@ -6,7 +6,7 @@
 .DESCRIPTION
   - Detects your Graph cloud from your MgGraph context (Commercial, GCC, DoD).
   - Uses Microsoft Graph v1.0 when possible; falls back to beta if needed.
-  - Resolves role scope tags (v1-first, beta fallback).
+  - Resolves role scope tags (v1-first, beta fallback)..
   - Lists only remediations that include the specified Source scope tag.
   - Clone via interactive picker or exact name(s) with -RemediationName.
   - Clones include detection/remediation scripts and desired scope tags.
@@ -305,3 +305,4 @@ function Copy-IntuneRemediationScript {
   }
   Write-Host "Done."
 }
+
